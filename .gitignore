@@ -1,0 +1,7 @@
+.DS_Store
+.state.json
+.pid
+.product_cache.json
+monitor.log
+stdout.log
+stderr.log

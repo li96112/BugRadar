@@ -1,0 +1,20 @@
+{
+  "zentao": {
+    "url": "https://your-zentao-domain.com",
+    "basic_user": "Basic认证用户名（没有就留空）",
+    "basic_pass": "Basic认证密码（没有就留空）",
+    "account": "你的禅道账号",
+    "password": "你的禅道密码"
+  },
+  "telegram": {
+    "bot_token": "你的机器人Token（从 @BotFather 获取）",
+    "chat_id": "你的群组ID（运行 --get-chat-id 获取）"
+  },
+  "members": [
+    {"name": "张三", "uids": ["zhangsan"]},
+    {"name": "李四", "uids": ["lisi001", "lisi002"]}
+  ],
+  "product_prefixes": [],
+  "interval_seconds": 1800,
+  "overdue_hours": 24
+}
